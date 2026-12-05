@@ -1,0 +1,6 @@
+{
+  "name": "Shivesh Nursing Home & Maternity Centre",
+  "description": "Compassionate maternity care, women's healthcare, paediatrics, surgical and diagnostic services in Vikaspuri, New Delhi led by Dr. Saloni Chopra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
